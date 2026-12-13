@@ -16,3 +16,4 @@ gh = "latest"          # git credential helper
 git-lfs = "latest"     # git lfs filter is `required = true`
 tree-sitter = "latest" # nvim-treesitter needs the CLI to build parsers
 jq = "latest"
+bun = "latest"
