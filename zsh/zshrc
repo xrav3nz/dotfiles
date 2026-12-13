@@ -20,7 +20,7 @@ if command -v mise >/dev/null; then
 fi
 
 if command -v tmux >/dev/null; then
-  if [ -z "$TMUX" ] && [ -z "$VSCODE_INJECTION" ]; then
+  if [ -z "$TMUX" ] && [ -z "$VSCODE_INJECTION" ] && [ "$TERM_PROGRAM" != "rex" ]; then
     tmux attach -t general || tmux new -s general
   fi
 fi
