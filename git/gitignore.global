@@ -16,3 +16,5 @@ CLAUDE.local.md
 
 ### Git ###
 .worktrees-kzh
+
+**/.claude/settings.local.json
