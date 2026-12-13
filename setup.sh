@@ -44,6 +44,9 @@ ln -sfn "${DOT_PATH}/nvim" ~/.config/nvim
 rm -rf ~/.config/kitty
 ln -sfn "${DOT_PATH}/kitty" ~/.config/kitty
 
+mkdir -p ~/.config/rex
+ln -sfn "${DOT_PATH}/rex/init.lua" ~/.config/rex/init.lua
+
 # Link only the file so ~/.config/mise/conf.d can hold machine-local config.
 mkdir -p ~/.config/mise
 ln -sfn "${DOT_PATH}/mise/config.toml" ~/.config/mise/config.toml
