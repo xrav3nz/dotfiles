@@ -3,7 +3,7 @@
 [tools]
 # runtimes
 node = "26"
-ruby = "4.0"
+ruby = "4.1"
 
 # CLI tools (zsh / git / nvim / LazyVim depend on these)
 neovim = "0.13"        # bump with :Lazy sync; lazy-lock.json is tied to it
