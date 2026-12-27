@@ -17,3 +17,6 @@ git-lfs = "latest"     # git lfs filter is `required = true`
 tree-sitter = "latest" # nvim-treesitter needs the CLI to build parsers
 jq = "latest"
 bun = "latest"
+
+[settings.self_update]
+auto = true
